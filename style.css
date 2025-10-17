@@ -52,13 +52,13 @@ input[type="radio"], input[type="checkbox"]{
 }
 
 button {
-   border: none;
-   width: 100%;
-   font-weight: bold;
-   cursor: pointer;
-   background-color: red;
-   color: white;
-   height: 41px;
+border: none;
+width: 100%;
+font-weight: bold;
+cursor: pointer;
+background-color: red;
+color: white;
+height: 41px;
 }
 
 
